@@ -1,0 +1,12 @@
+psutil
+fastapi
+uvicorn
+streamlit
+requests
+fastapi
+uvicorn
+streamlit
+psutil
+pydantic
+requests
+pytest
